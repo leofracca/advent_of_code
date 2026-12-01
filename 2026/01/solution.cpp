@@ -40,7 +40,7 @@ int solution2(const std::vector<int>& ids)
         countMap[id]++;
     }
 
-    // Find 3 most common ids
+    // Find 3 least common ids
     std::vector<std::pair<int, int>> countVec(countMap.begin(), countMap.end());
     std::sort(countVec.begin(), countVec.end(), [](const auto& a, const auto& b) {
         return a.second < b.second; // Sort by count descending
